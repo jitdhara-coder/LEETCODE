@@ -459,6 +459,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/jitdhara-coder/LEETCODE/tree/master/0050-powx-n) |
 | [0204-count-primes](https://github.com/jitdhara-coder/LEETCODE/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/jitdhara-coder/LEETCODE/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/jitdhara-coder/LEETCODE/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/jitdhara-coder/LEETCODE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/jitdhara-coder/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0507-perfect-number](https://github.com/jitdhara-coder/LEETCODE/tree/master/0507-perfect-number) |
@@ -704,4 +705,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1631-path-with-minimum-effort](https://github.com/jitdhara-coder/LEETCODE/tree/master/1631-path-with-minimum-effort) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/jitdhara-coder/LEETCODE/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->

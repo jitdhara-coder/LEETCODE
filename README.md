@@ -295,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/jitdhara-coder/LEETCODE/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0547-number-of-provinces](https://github.com/jitdhara-coder/LEETCODE/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/jitdhara-coder/LEETCODE/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/jitdhara-coder/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/jitdhara-coder/LEETCODE/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/jitdhara-coder/LEETCODE/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/jitdhara-coder/LEETCODE/tree/master/0802-find-eventual-safe-states) |
@@ -352,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/jitdhara-coder/LEETCODE/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/jitdhara-coder/LEETCODE/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/jitdhara-coder/LEETCODE/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/jitdhara-coder/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/jitdhara-coder/LEETCODE/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/jitdhara-coder/LEETCODE/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/jitdhara-coder/LEETCODE/tree/master/0802-find-eventual-safe-states) |
@@ -464,6 +466,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/jitdhara-coder/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0507-perfect-number](https://github.com/jitdhara-coder/LEETCODE/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/jitdhara-coder/LEETCODE/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/jitdhara-coder/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/jitdhara-coder/LEETCODE/tree/master/1201-ugly-number-iii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/jitdhara-coder/LEETCODE/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/jitdhara-coder/LEETCODE/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -494,6 +497,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/jitdhara-coder/LEETCODE/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/jitdhara-coder/LEETCODE/tree/master/0090-subsets-ii) |
+| [0672-bulb-switcher-ii](https://github.com/jitdhara-coder/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/jitdhara-coder/LEETCODE/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Simulation
 |  |
